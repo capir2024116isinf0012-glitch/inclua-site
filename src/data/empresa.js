@@ -63,6 +63,13 @@ export const empresa = {
       foto: "/images/odete.png",
       alt: "Foto de Odete Roitman",
       descricao: "Diretora e gerente de Projetos de Tecnologia da Incluá, lidera equipes e coordena projetos, garantindo que cada solução desenvolvida esteja alinhada aos objetivos da empresa e ao compromisso com a inclusão digital."
+    },
+    {
+      nome: "Damon Salvatore",
+      cargo:"Engenheiro de Software",
+      foto:"/images/damon.png",
+      alt:"Foto de Damon Salvatore",
+      descricao:"Engenheiro de Software da Incluá, atua no desenvolvimento e na arquitetura de sistemas digitais, criando soluções tecnológicas eficientes, inovadoras e acessíveis que promovem a inclusão digital."
     }
   ]
 };
