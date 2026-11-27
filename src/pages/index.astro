@@ -19,9 +19,11 @@ import { empresa } from '../data/empresa.js';
 	<section class="publico secao secao-alt">
 		<div class="container">
 			<h2>Quem Atendemos</h2>
-			<Cartao>
-				<p class="texto-publico">{empresa.publicoAlvo}</p>
-			</Cartao>
+			<div class="moldura-cartao">
+        <Cartao>
+          <p class="texto-publico">{empresa.publicoAlvo}</p>
+        </Cartao>
+</div>
 		</div>
 	</section>
 </LayoutBase>
@@ -57,4 +59,18 @@ import { empresa } from '../data/empresa.js';
 		font-size: 1.125rem;
 		color: var(--cor-texto-secundario);
 	}
+
+	.moldura-cartao {
+    padding: 4px;
+    border-radius: 16px;
+
+    background: linear-gradient(
+        90deg,
+        #A000F5 0%,
+        #0878F8 55%,
+        #00C8F5 100%
+    );
+
+    box-shadow: 0 5px 18px rgba(8, 120, 232, 0.15);
+}
 </style>

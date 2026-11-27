@@ -3,9 +3,9 @@
   /* Paleta de Cores baseada no Logo */
   --cor-primaria: #10152D;
   --cor-secundaria: #0878E8;
-  --cor-destaque: #8D1BF4;
-  --cor-fundo: #FFFFFF;
-  --cor-fundo-alt: #F4F7FF;
+  --cor-destaque: #cecaf9;
+  --cor-fundo: #f8facc;
+  --cor-fundo-alt:#f8facc;
   --cor-texto: #334155;
   --cor-texto-secundario: #64748B;
   --cor-texto-invertido: #FFFFFF;
@@ -43,7 +43,7 @@
 }
 
 body {
-  font-family: 'DM Sans', sans-serif;
+  font-family: Arial, sans-serif;
   background-color: var(--cor-fundo);
   color: var(--cor-texto);
   line-height: 1.6;
@@ -52,12 +52,13 @@ body {
   min-height: 100vh;
 }
 
+
 main {
   flex: 1;
 }
 
 h1, h2, h3 {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Trebuchet MS', sans-serif;
   font-weight: 700;
   color: var(--cor-primaria);
   line-height: 1.2;
@@ -95,7 +96,7 @@ a:hover {
 
 .btn {
   display: inline-block;
-  background-color: var(--cor-secundaria);
+  background-color: #ac33ec;
   color: var(--cor-texto-invertido);
   padding: 0.75rem 1.5rem;
   border-radius: var(--borda-raio);
@@ -105,6 +106,7 @@ a:hover {
 }
 
 .btn:hover {
-  background-color: var(--cor-primaria);
+  background-color:#d408f8;
   text-decoration: none;
 }
+
