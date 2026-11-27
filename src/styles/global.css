@@ -23,9 +23,9 @@
 );
 
 --degrade-hero: linear-gradient(
-    135deg,
+    45deg,
     #A000F5 0%,
-    #0878F8 55%,
+    #0878F8 75%,
     #00C8F5 100%
 );
 
